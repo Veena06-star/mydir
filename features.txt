@@ -3,9 +3,7 @@ Login into feature branch
 New changes for Stash
 New changes for Stash
 Login into feature branch
-<<<<<<< HEAD
-=======
 Cherry pick line 1
 Cherry pick line 2
 Cherry pick line 3
->>>>>>> 3f84539 (Commit 3 on feature)
+
